@@ -146,17 +146,3 @@ Folders are auto-generated from Arcade titles using smart extraction:
 ## Contributing
 
 Contributions are welcome! Please feel free to submit issues or pull requests.
-
-## License
-
-[Add your license here]
-
-## Related
-
-- [Claude Code Documentation](https://github.com/anthropics/claude-code)
-- [Red Hat Developers](https://developers.redhat.com/)
-- [Arcade Demo Platform](https://www.arcade.software/)
-
----
-
-**Note**: This skill is designed for Red Hat content but can be adapted for other product demonstrations with similar RTFD structures (macOS Rich Text Format Directory with embedded images).
